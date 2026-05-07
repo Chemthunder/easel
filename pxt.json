@@ -8,7 +8,7 @@
         "main.ts",
         "README.md",
         "assets.json",
-        "backlog.ts"
+        "easel.ts"
     ],
     "testFiles": [
         "test.ts"
